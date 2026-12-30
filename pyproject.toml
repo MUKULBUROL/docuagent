@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docuagent"
+version = "0.1.0"
+description = "Document Q&A agent with Gemini function calling, document search, calculator and unit-converter tools"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+docuagent = "docuagent.cli:main"
+
+[tool.setuptools]
+packages = ["docuagent", "docuagent.tools"]

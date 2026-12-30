@@ -1,0 +1,29 @@
+{
+  "note": "A hand-written script of model turns, not a capture of a live Gemini session. It exists so the whole loop, including the real tools, can be run with no API key. Every tool call below really runs against data/corpus.",
+  "question": "How many hours does the Ember probe's battery last?",
+  "model": "replay:ember-battery",
+  "turns": [
+    {
+      "text": "",
+      "tool_calls": [
+        {
+          "name": "search_documents",
+          "args": {"query": "ember probe battery life days", "top_k": 3}
+        }
+      ]
+    },
+    {
+      "text": "",
+      "tool_calls": [
+        {
+          "name": "convert_units",
+          "args": {"value": 180, "from_unit": "day", "to_unit": "hour"}
+        }
+      ]
+    },
+    {
+      "text": "About 4320 hours. The Ember manual gives 180 days of battery life at the default 15 minute sampling interval, and warns that a shorter interval drains the cell faster than the interval alone suggests (ember-probe-manual#0).",
+      "tool_calls": []
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# Local secrets and generated files. Never commit a key.
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
